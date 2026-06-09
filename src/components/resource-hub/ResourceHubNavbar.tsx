@@ -2,8 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { Menu, X, ChevronDown } from 'lucide-react';
 import { motion } from 'motion/react';
-
-const mecsuLogo = '/assets/mecsu.png';
+import mecsuLogo from '../../assets/mecsu.png';
 
 interface DropdownItem {
   label: string;

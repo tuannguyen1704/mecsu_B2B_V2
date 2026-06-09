@@ -1,7 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-
-const mecsuLogo = '/assets/mecsu.png';
+import mecsuLogo from '../../assets/mecsu.png';
 
 export default function ResourceHubFooter() {
   const currentYear = new Date().getFullYear();

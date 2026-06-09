@@ -46,8 +46,7 @@ import { useSupabaseImages } from "../hooks/useSupabaseImages";
 import { toSlug, generateCategoryUrl } from "../lib/utils";
 import { useAuth } from "../hooks/useAuth";
 import { Product } from "../types";
-
-const mecsuLogo = "/src/assets/images/mecsu-sologan.png";
+import mecsuLogo from "../assets/images/mecsu-sologan.png";
 
 const ICON_MAP: Record<string, any> = {
   Blocks,
